@@ -1,6 +1,6 @@
 # Welcome
 
-**URL**: to be updated
+**URL**: [Portfolio](https://portfolio-showcase-bh2l.onrender.com)
 
 ## What technologies are used for this project?
 
