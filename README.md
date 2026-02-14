@@ -1,7 +1,5 @@
 # Welcome
 
-## Project info
-
 **URL**: to be updated
 
 ## What technologies are used for this project?
