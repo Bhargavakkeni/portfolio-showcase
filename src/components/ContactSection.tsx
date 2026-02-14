@@ -46,7 +46,7 @@ const ContactSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="flex items-center justify-center gap-4 mb-12"
+          className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"
         >
           {links.map((link) => (
             <Button key={link.label} variant="outline" size="lg" className="border-border hover:border-primary/50 hover:text-black" asChild>
