@@ -1,40 +1,40 @@
-import { motion } from 'framer-motion';
+import { motion } from "framer-motion";
 
 const skillCategories = [
   {
-    title: 'Languages',
-    skills: ['Python', 'JavaScript', 'TypeScript', 'SQL'],
+    title: "Languages",
+    skills: ["Python", "JavaScript", "TypeScript", "SQL"],
   },
   {
-    title: 'Frameworks & Libraries',
+    title: "Frameworks & Libraries",
     skills: [
-      'React.js',
-      'Next.js',
-      'NestJS',
-      'Express.js',
-      'Django',
-      'Laravel',
-      'Tailwind CSS',
-      'Bootstrap',
-      'Material UI',
-      'Prisma',
+      "React.js",
+      "Next.js",
+      "NestJS",
+      "Express.js",
+      "Django",
+      "Laravel",
+      "Tailwind CSS",
+      "Bootstrap",
+      "Material UI",
+      "Prisma",
     ],
   },
   {
-    title: 'Databases',
-    skills: ['MySQL', 'PostgreSQL', 'MongoDB'],
+    title: "Databases",
+    skills: ["MySQL", "PostgreSQL", "MongoDB"],
   },
   {
-    title: 'CMS',
-    skills: ['Strapi', 'WordPress'],
+    title: "CMS",
+    skills: ["Strapi", "WordPress"],
   },
   {
-    title: 'APIs & Integrations',
-    skills: ['REST APIs', 'Zapier', 'Stripe', 'Razorpay', 'Mollie'],
+    title: "APIs & Integrations",
+    skills: ["REST APIs", "Zapier", "Stripe", "Razorpay", "Mollie"],
   },
   {
-    title: 'DevOps & Tools',
-    skills: ['Git', 'Docker', 'Postman'],
+    title: "DevOps & Tools",
+    skills: ["Git", "Docker", "Postman"],
   },
 ];
 
@@ -59,8 +59,12 @@ const SkillsSection = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <p className="text-primary font-mono text-sm mb-2 tracking-widest uppercase">What I Work With</p>
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Skills & Technologies</h2>
+          <p className="text-primary font-mono text-sm mb-2 tracking-widest uppercase">
+            What I Work With
+          </p>
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground">
+            Skills & Technologies
+          </h2>
         </motion.div>
 
         <motion.div
@@ -76,7 +80,9 @@ const SkillsSection = () => {
               variants={item}
               className="rounded-xl border border-border bg-card p-6 hover:border-primary/30 transition-colors"
             >
-              <h3 className="text-lg font-semibold text-foreground mb-4">{cat.title}</h3>
+              <h3 className="text-lg font-semibold text-foreground mb-4">
+                {cat.title}
+              </h3>
               <div className="flex flex-wrap gap-2">
                 {cat.skills.map((skill) => (
                   <span
