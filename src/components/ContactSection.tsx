@@ -1,5 +1,7 @@
 import { motion } from 'framer-motion';
-import { Mail, Phone, Linkedin, Github, ExternalLink } from 'lucide-react';
+import { Mail, Phone, Linkedin, Github, ExternalLink, Download } from 'lucide-react';
+
+const RESUME_DOWNLOAD_URL = 'https://drive.google.com/uc?export=download&id=1vch3SpElHufqFR3D_EYIwHCfMGcFGSMb';
 import { Button } from '@/components/ui/button';
 
 const links = [
@@ -11,7 +13,7 @@ const links = [
 
 const ContactSection = () => {
   return (
-    <section id="contact" className="py-24 px-6">
+    <section id="contact" className="py-18 px-6">
       <div className="max-w-3xl mx-auto text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -59,13 +61,20 @@ const ContactSection = () => {
         </motion.div>
 
         <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.5 }}
+          className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
           <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 font-semibold glow-border" asChild>
             <a href="mailto:bhargavakkeni123@gmail.com">Send Me an Email</a>
+          </Button>
+          <Button size="lg" variant="outline" className="border-border hover:border-primary/50 hover:text-black" asChild>
+            <a href={RESUME_DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" download="Bhargav_Akkeni_Resume.pdf" className="flex items-center gap-2">
+              <Download size={18} />
+              Download Resume
+            </a>
           </Button>
         </motion.div>
 

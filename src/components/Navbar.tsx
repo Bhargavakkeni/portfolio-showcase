@@ -1,11 +1,15 @@
 import { useState, useEffect } from 'react';
 import { cn } from '@/lib/utils';
 
+const RESUME_DOWNLOAD_URL = 'https://drive.google.com/uc?export=download&id=1vch3SpElHufqFR3D_EYIwHCfMGcFGSMb';
+
 const navItems = [
   { label: 'About', href: '#hero' },
   { label: 'Skills', href: '#skills' },
+  { label: 'Experience', href: '#experience' },
   { label: 'Projects', href: '#projects' },
   { label: 'Contact', href: '#contact' },
+  { label: 'Resume', href: RESUME_DOWNLOAD_URL, external: true },
 ];
 
 const Navbar = () => {
@@ -31,6 +35,7 @@ const Navbar = () => {
             <a
               key={item.href}
               href={item.href}
+              {...(item.external ? { target: '_blank', rel: 'noopener noreferrer', download: 'Bhargav_Akkeni_Resume.pdf' } : {})}
               className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors"
             >
               {item.label}
