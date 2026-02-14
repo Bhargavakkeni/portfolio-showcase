@@ -1,46 +1,40 @@
-import { motion } from 'framer-motion';
-import { ExternalLink } from 'lucide-react';
+import { motion } from "framer-motion";
+import { ExternalLink } from "lucide-react";
 
 const projects = [
   {
-    title: 'Skoop',
-    subtitle: 'Video, Content & CRM Platform for LinkedIn',
+    title: "Skoop",
+    subtitle: "Video, Content & CRM Platform for LinkedIn",
     description:
-      'Worked on and maintained a full-stack production platform, contributing to the website, Chrome extension, CRM dashboard, and Node.js/Express backend powered by MySQL.',
+      "Worked on and maintained a full-stack production platform, contributing to the website, Chrome extension, CRM dashboard, and Node.js/Express backend powered by MySQL.",
     tech: [
-      'Node.js',
-      'Express.js',
-      'MySQL',
-      'JavaScript',
-      'Chrome Extension APIs',
-      'Razorpay',
+      "Node.js",
+      "Express.js",
+      "MySQL",
+      "JavaScript",
+      "Chrome Extension APIs",
+      "Razorpay",
     ],
     highlights: [
-      'Implemented dynamic video backgrounds for video recording and AI-powered content generation',
-      'Enhanced CRM dashboard flows with affiliate and distributor features',
-      'Integrated Razorpay subscriptions with coupon support and AppSumo lifetime licensing',
-      'Developed a campaign-focused landing page to improve user onboarding',
+      "Implemented dynamic video backgrounds for video recording and AI-powered content generation",
+      "Enhanced CRM dashboard flows with affiliate and distributor features",
+      "Integrated Razorpay subscriptions with coupon support and AppSumo lifetime licensing",
+      "Developed a campaign-focused landing page to improve user onboarding",
     ],
   },
   {
-    title: 'Domain Marketplace',
-    subtitle: 'Full-Stack E-Commerce Platform',
+    title: "Domain Marketplace",
+    subtitle: "Full-Stack E-Commerce Platform",
     description:
-      'Built a Next.js-based full-stack domain marketplace similar to GoDaddy, enabling domain search, purchase, and checkout with secure authentication and payments.',
-    tech: [
-      'Next.js',
-      'JavaScript',
-      'JWT',
-      'Domain APIs',
-      'Mollie',
-    ],
+      "Built a Next.js-based full-stack domain marketplace similar to GoDaddy, enabling domain search, purchase, and checkout with secure authentication and payments.",
+    tech: ["Next.js", "JavaScript", "JWT", "Domain APIs", "Mollie"],
     highlights: [
-      'Integrated third-party domain APIs with real-time search and availability',
-      'Implemented JWT-based authentication and protected user flows',
-      'Built search UI, cart, and checkout experience for domain purchases',
-      'Integrated Mollie payment gateway for secure transactions',
+      "Integrated third-party domain APIs with real-time search and availability",
+      "Implemented JWT-based authentication and protected user flows",
+      "Built search UI, cart, and checkout experience for domain purchases",
+      "Integrated Mollie payment gateway for secure transactions",
     ],
-  }
+  },
 ];
 
 const ProjectsSection = () => {
@@ -54,8 +48,12 @@ const ProjectsSection = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <p className="text-primary font-mono text-sm mb-2 tracking-widest uppercase">Featured Work</p>
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground">Projects</h2>
+          <p className="text-primary font-mono text-sm mb-2 tracking-widest uppercase">
+            Featured Work
+          </p>
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground">
+            Projects
+          </h2>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -73,16 +71,23 @@ const ProjectsSection = () => {
                   <h3 className="text-2xl font-bold text-foreground group-hover:text-primary transition-colors">
                     {project.title}
                   </h3>
-                  <p className="text-sm text-muted-foreground">{project.subtitle}</p>
+                  <p className="text-sm text-muted-foreground">
+                    {project.subtitle}
+                  </p>
                 </div>
                 {/* <ExternalLink size={20} className="text-muted-foreground group-hover:text-primary transition-colors mt-1" /> */}
               </div>
 
-              <p className="text-muted-foreground mb-6 leading-relaxed">{project.description}</p>
+              <p className="text-muted-foreground mb-6 leading-relaxed">
+                {project.description}
+              </p>
 
               <ul className="space-y-2 mb-6">
                 {project.highlights.map((h) => (
-                  <li key={h} className="flex items-center gap-2 text-sm text-muted-foreground">
+                  <li
+                    key={h}
+                    className="flex items-center gap-2 text-sm text-muted-foreground"
+                  >
                     <span className="w-1.5 h-1.5 rounded-full bg-primary shrink-0" />
                     {h}
                   </li>
