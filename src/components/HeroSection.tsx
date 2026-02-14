@@ -7,8 +7,7 @@ import {
   Download,
 } from "lucide-react";
 
-const RESUME_DOWNLOAD_URL =
-  "https://drive.google.com/uc?export=download&id=1vch3SpElHufqFR3D_EYIwHCfMGcFGSMb";
+const RESUME_DOWNLOAD_URL = import.meta.env.VITE_RESUME_DOWNLOAD_URL;
 import { Button } from "@/components/ui/button";
 
 const HeroSection = () => {

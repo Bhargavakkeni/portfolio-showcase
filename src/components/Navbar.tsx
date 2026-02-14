@@ -1,8 +1,7 @@
 import { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 
-const RESUME_DOWNLOAD_URL =
-  "https://drive.google.com/uc?export=download&id=1vch3SpElHufqFR3D_EYIwHCfMGcFGSMb";
+const RESUME_DOWNLOAD_URL = import.meta.env.VITE_RESUME_DOWNLOAD_URL;
 
 const navItems = [
   { label: "About", href: "#hero" },
