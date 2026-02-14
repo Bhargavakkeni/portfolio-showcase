@@ -33,11 +33,11 @@ const ContactSection = () => {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-12"
         >
-          <a href="mailto:bhargavakkeni@gmail.com" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
-            <Mail size={18} /> bhargavakkeni@gmail.com
+          <a href="mailto:bhargavakkeni123@gmail.com" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
+            <Mail size={18} /> bhargavakkeni123@gmail.com
           </a>
-          <a href="tel:+13097060577" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
-            <Phone size={18} /> (309) 706-0577
+          <a href="tel:+917386967460" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
+            <Phone size={18} /> +91 7386967460
           </a>
         </motion.div>
 
@@ -65,13 +65,13 @@ const ContactSection = () => {
           transition={{ duration: 0.6, delay: 0.5 }}
         >
           <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 font-semibold glow-border" asChild>
-            <a href="mailto:bhargavakkeni@gmail.com">Send Me an Email</a>
+            <a href="mailto:bhargavakkeni123@gmail.com">Send Me an Email</a>
           </Button>
         </motion.div>
 
         <div className="mt-20 pt-8 border-t border-border">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Bhargav Akkeni. Built with React & Tailwind CSS.
+            © {new Date().getFullYear()} Bhargav Akkeni.
           </p>
         </div>
       </div>
