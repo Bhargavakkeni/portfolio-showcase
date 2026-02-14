@@ -4,28 +4,43 @@ import { ExternalLink } from 'lucide-react';
 const projects = [
   {
     title: 'Skoop',
-    subtitle: 'Social Networking Platform',
+    subtitle: 'Video, Content & CRM Platform for LinkedIn',
     description:
-      'Built a full-stack social networking app with real-time interactions. Features include user authentication, post creation with media uploads, infinite scroll feeds, and a responsive UI optimized for mobile and desktop.',
-    tech: ['React.js', 'Node.js', 'MongoDB', 'Tailwind CSS', 'JWT', 'REST APIs'],
+      'Worked on and maintained a full-stack production platform, contributing to the website, Chrome extension, CRM dashboard, and Node.js/Express backend powered by MySQL.',
+    tech: [
+      'Node.js',
+      'Express.js',
+      'MySQL',
+      'JavaScript',
+      'Chrome Extension APIs',
+      'Razorpay',
+    ],
     highlights: [
-      'Real-time feed with infinite scroll',
-      'Secure JWT-based authentication',
-      'Media upload & cloud storage integration',
+      'Implemented dynamic video backgrounds for video recording and AI-powered content generation',
+      'Enhanced CRM dashboard flows with affiliate and distributor features',
+      'Integrated Razorpay subscriptions with coupon support and AppSumo lifetime licensing',
+      'Developed a campaign-focused landing page to improve user onboarding',
     ],
   },
   {
     title: 'Domain Marketplace',
-    subtitle: 'E-Commerce Platform',
+    subtitle: 'Full-Stack E-Commerce Platform',
     description:
-      'Developed an online marketplace for buying and selling domain names. Integrated Stripe for secure payments, built admin dashboards, and implemented search with advanced filtering.',
-    tech: ['React.js', 'Spring Boot', 'PostgreSQL', 'Stripe', 'Docker', 'AWS'],
-    highlights: [
-      'Stripe payment integration',
-      'Admin dashboard with analytics',
-      'Dockerized deployment on AWS',
+      'Built a Next.js-based full-stack domain marketplace similar to GoDaddy, enabling domain search, purchase, and checkout with secure authentication and payments.',
+    tech: [
+      'Next.js',
+      'JavaScript',
+      'JWT',
+      'Domain APIs',
+      'Mollie',
     ],
-  },
+    highlights: [
+      'Integrated third-party domain APIs with real-time search and availability',
+      'Implemented JWT-based authentication and protected user flows',
+      'Built search UI, cart, and checkout experience for domain purchases',
+      'Integrated Mollie payment gateway for secure transactions',
+    ],
+  }
 ];
 
 const ProjectsSection = () => {
@@ -60,7 +75,7 @@ const ProjectsSection = () => {
                   </h3>
                   <p className="text-sm text-muted-foreground">{project.subtitle}</p>
                 </div>
-                <ExternalLink size={20} className="text-muted-foreground group-hover:text-primary transition-colors mt-1" />
+                {/* <ExternalLink size={20} className="text-muted-foreground group-hover:text-primary transition-colors mt-1" /> */}
               </div>
 
               <p className="text-muted-foreground mb-6 leading-relaxed">{project.description}</p>

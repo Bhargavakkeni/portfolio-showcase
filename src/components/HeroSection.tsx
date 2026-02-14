@@ -17,7 +17,7 @@ const HeroSection = () => {
           transition={{ duration: 0.8 }}
         >
           <p className="text-primary font-mono text-sm mb-4 tracking-widest uppercase">
-            Full-Stack Software Engineer
+            Full-Stack Developer
           </p>
           <h1 className="text-5xl md:text-7xl font-black mb-6 leading-tight">
             <span className="text-foreground">Bhargav</span>{' '}
@@ -38,7 +38,7 @@ const HeroSection = () => {
           <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 font-semibold glow-border" asChild>
             <a href="#projects">View Projects</a>
           </Button>
-          <Button size="lg" variant="outline" className="border-border hover:border-primary/50 hover:text-primary" asChild>
+          <Button size="lg" variant="outline" className="border-border hover:border-primary/50 hover:text-black" asChild>
             <a href="#contact">Get In Touch</a>
           </Button>
         </motion.div>
@@ -50,15 +50,15 @@ const HeroSection = () => {
           className="flex items-center justify-center gap-5"
         >
           <a href="https://linkedin.com/in/bhargavakkeni" target="_blank" rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-primary transition-colors">
+            className="text-muted-foreground hover:text-primary transition-colors" title='LinkedIn'>
             <Linkedin size={22} />
           </a>
           <a href="https://github.com/bhargavakkeni" target="_blank" rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-primary transition-colors">
+            className="text-muted-foreground hover:text-primary transition-colors" title='GitHub'>
             <Github size={22} />
           </a>
           <a href="https://www.hackerrank.com/profile/bhargavakkeni" target="_blank" rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-primary transition-colors">
+            className="text-muted-foreground hover:text-primary transition-colors" title='HackerRank'>
             <ExternalLink size={22} />
           </a>
         </motion.div>
@@ -67,10 +67,10 @@ const HeroSection = () => {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.2 }}
-          className="absolute bottom-10 left-1/2 -translate-x-1/2"
+          className="absolute bottom-10 left-1/2 top-[108%] -translate-x-1/2"
         >
           <a href="#skills" className="text-muted-foreground hover:text-primary transition-colors animate-bounce block">
-            <ArrowDown size={24} />
+            <ArrowDown size={26} />
           </a>
         </motion.div>
       </div>

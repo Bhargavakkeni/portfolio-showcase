@@ -3,19 +3,38 @@ import { motion } from 'framer-motion';
 const skillCategories = [
   {
     title: 'Languages',
-    skills: ['Java', 'Python', 'JavaScript', 'TypeScript', 'C', 'SQL', 'HTML', 'CSS'],
+    skills: ['Python', 'JavaScript', 'TypeScript', 'SQL'],
   },
   {
-    title: 'Frameworks',
-    skills: ['React.js', 'Angular', 'Node.js', 'Spring Boot', 'Django', 'Express.js', 'Tailwind CSS', 'Bootstrap'],
+    title: 'Frameworks & Libraries',
+    skills: [
+      'React.js',
+      'Next.js',
+      'NestJS',
+      'Express.js',
+      'Django',
+      'Laravel',
+      'Tailwind CSS',
+      'Bootstrap',
+      'Material UI',
+      'Prisma',
+    ],
   },
   {
     title: 'Databases',
-    skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'Firebase', 'Supabase'],
+    skills: ['MySQL', 'PostgreSQL', 'MongoDB'],
   },
   {
-    title: 'Tools & Cloud',
-    skills: ['Git', 'Docker', 'AWS', 'Jira', 'Postman', 'Salesforce', 'REST APIs', 'Agile/Scrum'],
+    title: 'CMS',
+    skills: ['Strapi', 'WordPress'],
+  },
+  {
+    title: 'APIs & Integrations',
+    skills: ['REST APIs', 'Zapier', 'Stripe', 'Razorpay', 'Mollie'],
+  },
+  {
+    title: 'DevOps & Tools',
+    skills: ['Git', 'Docker', 'Postman'],
   },
 ];
 
