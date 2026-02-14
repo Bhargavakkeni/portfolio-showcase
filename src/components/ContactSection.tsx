@@ -49,7 +49,7 @@ const ContactSection = () => {
           className="flex items-center justify-center gap-4 mb-12"
         >
           {links.map((link) => (
-            <Button key={link.label} variant="outline" size="lg" className="border-border hover:border-primary/50 hover:text-primary" asChild>
+            <Button key={link.label} variant="outline" size="lg" className="border-border hover:border-primary/50 hover:text-black" asChild>
               <a href={link.href} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
                 <link.icon size={18} />
                 {link.label}
